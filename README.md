@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.jpg" alt="Documentation Instructions — AI Docs · Standards" width="100%" />
+</p>
+
 # Documentation Instructions
 
 Standardized guidelines for AI-assisted documentation and test coverage in .NET solutions. Use these instructions to keep XML documentation, naming conventions, and unit tests consistent across repositories.
