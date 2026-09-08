@@ -1,0 +1,27 @@
+# Governance — Security (documentation-instructions)
+
+> Específico do projeto — gerado em 2026-08-24.
+
+## Regras
+
+- Não commitutar secrets, credentials, keystores ou service accounts.
+- Não logar tokens, PII ou payloads sensíveis.
+- Dependências novas: avaliar CVE / licença antes do merge.
+
+## Integrações sob controle
+
+- Ver Knowledge/Architecture.md
+
+## Secrets
+
+| Tipo | Onde (esperado) | Git |
+|------|-----------------|-----|
+| Env / defines | `.env`, `config/*` local | gitignored |
+| Cloud keys | service accounts / dart_defines | gitignored |
+| Tokens CI | secrets do provedor CI | fora do repo |
+
+## IA
+
+- Humano aprova commit/push/release (`ask`)
+- Decisões críticas com aprovação humana
+- Sem feature de IA detectada — revisar se isso mudar
